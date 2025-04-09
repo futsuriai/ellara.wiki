@@ -80,5 +80,4 @@ Browse the wiki content using the sidebar or the structure below:
   * [Eulogia](Eulogia)
   * [Eulogia’s Divine Light](Eulogia’s-Divine-Light)
   * [Light Radiance](Light-Radiance)
-* [Heretical Magics](Heretical-Magics)
 * [README](README)
