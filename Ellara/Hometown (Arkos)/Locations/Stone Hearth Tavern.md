@@ -1,7 +1,7 @@
 # The Stone Hearth Tavern
 
 ## Overview
-The primary gathering place in [[Arkos]], owned and operated by [[Town People/Marta Flint|Marta Flint]]. The tavern serves as a neutral ground where locals, quarry workers, and occasional visitors can mingle.
+The primary gathering place in [Arkos](Arkos), owned and operated by [Marta Flint](Marta-Flint). The tavern serves as a neutral ground where locals, quarry workers, and occasional visitors can mingle.
 
 ## Atmosphere
 - Warm, inviting interior with a large stone hearth (namesake)
@@ -13,16 +13,16 @@ The primary gathering place in [[Arkos]], owned and operated by [[Town People/Ma
 - Social hub.
 - Information exchange center of the town
 - Safe haven for private conversations
-- [[Ellara|Ellara]] rarely visited as this was a bit too "worldly" for her
-- [[Lyra Meadowlight|Lyra Meadowlight]] occasionally helped serve during busy market days
+- [Ellara](Ellara) rarely visited as this was a bit too "worldly" for her
+- [Lyra Meadowlight](Lyra-Meadowlight) occasionally helped serve during busy market days
 
 ## Menu Offerings
 - Hearty, simple meals prepared with local ingredients
 - Local ales and ciders
-- Select imported wines and spirits from the [[Capital|Capital]] for special occasions
-- Famous for [[Marta Flint|Marta's]] fresh-baked bread
+- Select imported wines and spirits from the [Capital](Capital) for special occasions
+- Famous for [Marta's](Marta-Flint) fresh-baked bread
 
 ## Notable Events
-- Weekly gatherings of [[Quarry Guild|quarry workers]] after payday
-- Seasonal festivals where even [[Brother Theron|Brother Theron]] might make an appearance
-- Occasional visits from traders bringing news from the [[PROVINCE|Province]]
+- Weekly gatherings of [quarry workers](Quarry-Guild) after payday
+- Seasonal festivals where even [Brother Theron](Brother-Theron) might make an appearance
+- Occasional visits from traders bringing news from the [Province](PROVINCE)

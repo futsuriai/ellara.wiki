@@ -24,7 +24,7 @@ Ellara struggles with several deep tensions between her highland upbringing and 
   
 - **Honesty vs. Self-Preservation** - Torn between full disclosure about her spiritual experiences and the necessity of discretion to avoid suspicion or censure.
   
-- **Loyalty to Mentors vs. New Influences** - Feels conflicted about embracing new religious perspectives that might contradict [[../Relationships/Abbot Aris|Abbot Aris]]'s teachings.
+- **Loyalty to Mentors vs. New Influences** - Feels conflicted about embracing new religious perspectives that might contradict [Abbot Aris](Abbot-Aris)'s teachings.
 
 ## Spiritual Identity Crisis
 
