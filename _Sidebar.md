@@ -79,4 +79,3 @@
   * [Eulogia](Eulogia)
   * [Eulogia’s Divine Light](Eulogia’s-Divine-Light)
   * [Light Radiance](Light-Radiance)
-* [README](README)
