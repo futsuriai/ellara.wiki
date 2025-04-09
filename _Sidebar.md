@@ -6,12 +6,14 @@
     * [Fey Influence](Fey-Influence)
     * [Fey](Fey)
 * **Ellara**
-  * **Background**
+  <details>
+  * <summary>**Background**</summary>
     * [Background](Background)
     * [Early Life and Initiation](Early-Life-and-Initiation)
     * [Personality Traits](Personality-Traits)
     * [Transfer to the Capital](Transfer-to-the-Capital)
     * [Views and Prejudices](Views-and-Prejudices)
+  <details>
   * **Capital Life**
     * [Appearance and Attire](Appearance-and-Attire)
     * [Daily Rituals](Daily-Rituals)
