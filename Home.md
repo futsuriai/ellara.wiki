@@ -14,7 +14,7 @@ Browse the wiki content using the sidebar or the structure below:
     * [Transfer to the Capital](Ellara/Background/Transfer-to-the-Capital)
     * [Views and Prejudices](Ellara/Background/Views-and-Prejudices)
   * **Capital Life**
-    * [Appearance and Attire](Ellara/Capital Life/Appearance-and-Attire)
+    * [Appearance and Attire](Ellara/Capital-Life/Appearance-and-Attire)
     * [Daily Rituals](Ellara/Capital Life/Daily-Rituals)
     * [Dietary Preferences](Ellara/Capital Life/Dietary-Preferences)
     * [Living Arrangements](Ellara/Capital Life/Living-Arrangements)
