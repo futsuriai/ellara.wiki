@@ -1,9 +1,6 @@
 # Wiki Navigation
 
 * [Home](Home)
-* **.github**
-  * **scripts**
-  * **workflows**
 * **Beings**
   * **Fey**
     * [Fey Influence](Beings/Fey/Fey-Influence)

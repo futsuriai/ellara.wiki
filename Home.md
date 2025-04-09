@@ -2,9 +2,6 @@
 
 Browse the wiki content using the sidebar or the structure below:
 
-* **.github**
-  * **scripts**
-  * **workflows**
 * **Beings**
   * **Fey**
     * [Fey Influence](Beings/Fey/Fey-Influence)
