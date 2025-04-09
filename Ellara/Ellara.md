@@ -2,7 +2,7 @@
 
 ## Background
 
-- [[Raised since childhood|Early Life and Initiation|]] in the [[Hometown (Arkos)/Priory/Priory of the Steadfast Light|Priory]] by [[Relationships/Abbot Aris|Abbot Aris]]
+- [[Raised since childhood|Early Life and Initiation|]] in the [[Priory|Priory of the Steadfast Light]] by [[Relationships/Abbot Aris|Abbot Aris]]
 - Devout Eulogian initiate with a deep spiritual connection to the [[Spirit/Spirit|Spirit]] that first manifested when [[Relationships/Lyra Meadowlight|Lyra]] lost her mother
 - Transferred to the Capital approximately 6 months ago, possibly due to her unusual spiritual manifestations
 
