@@ -1,5 +1,5 @@
-Pale, faintly luminescent stone favoured for [Eulogian](Eulogia) construction. The [quarry](Sunstone-Quarry) dominates the local economy and landscape of [Arkos](Arkos). The stone is particularly valued in [Eulogian](Eulogia) buildings for its symbolic connection to [Eulogia’s Divine Light](Eulogia%E2%80%99s-Divine-Light).
+Pale, faintly luminescent stone favoured for [[Eulogia|Eulogian]] construction. The [[Sunstone Quarry|quarry]] dominates the local economy and landscape of [[Arkos]]. The stone is particularly valued in [[Eulogia|Eulogian]] buildings for its symbolic connection to [[Eulogia’s Divine Light]].
 
-Managed primarily by the [Quarry Guild](Quarry-Guild), the stone extraction provides the main livelihood for many of [Arkos](Arkos)'s residents. The unique properties of Sunstone—both practical and potentially spiritual—make it a valuable resource that connects the remote town to the wider [Province](PROVINCE) and [Empire](Capital).
+Managed primarily by the [[Quarry Guild]], the stone extraction provides the main livelihood for many of [[Arkos]]'s residents. The unique properties of Sunstone—both practical and potentially spiritual—make it a valuable resource that connects the remote town to the wider [[PROVINCE|Province]] and [[Capital|Empire]].
 
-[EDIT](EDIT)
+[[EDIT]]
