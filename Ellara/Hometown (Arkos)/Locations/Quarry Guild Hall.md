@@ -1,7 +1,5 @@
-A functional, unadorned stone building near the [Kaelen Vance's](Kaelen-Vance) office and a meeting place for quarry-related matters (contracts, safety issues, quota negotiations).
+A functional, unadorned stone building near the [Market Square](Market-Square). It serves as [Kaelen Vance's](Kaelen-Vance) office and a meeting place for quarry-related matters (contracts, safety issues, quota negotiations).
 
-The building is constructed of unpolished [Guild](Quarry-Guild) leadership holds meetings.
+The building is constructed of unpolished [Sunstone](Sunstone) blocks that give off a subtle ambient light, making evening meetings possible with minimal lamp oil. The main chamber features a large table where the [Guild](Quarry-Guild) leadership holds meetings.
 
 A smaller room serves as a shrine that acknowledges both the [Eulogian faith](Eulogia) (officially) and—through subtle carvings and symbols—the older traditions connected to the [Standing Stones](Highland-Standing-Stones). Guild members often touch specific carvings for luck before heading to dangerous excavation sites.
-
-[EDIT](EDIT)

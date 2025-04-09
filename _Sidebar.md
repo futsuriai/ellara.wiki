@@ -62,8 +62,6 @@
     * [Abbot Aris](Abbot-Aris)
     * [Brother Theron](Brother-Theron)
     * [Lyra Meadowlight](Lyra-Meadowlight)
-    * [Peers](Peers)
-    * [Priory Elders (Hometown)](Priory-Elders-(Hometown))
   * **Spirit**
     * [Spirit](Spirit)
 * **Empire**

@@ -1,5 +1,5 @@
 An elderly woman living on the edge of town, possibly related to [Gareth Stonehand](Gareth-Stonehand) at the Priory. She serves as the town's unofficial herbalist and midwife, practicing older folk remedies passed down through generations. Some townsfolk seek her out secretly, especially when Priory methods fail or for matters the Priory condemns. [Abbot Aris](Abbot-Aris) views her with deep suspicion.
 
-As a child, [Lyra Meadowlight's](Lyra-Meadowlight) mother was ill, though ultimately unable to save her.
+When [Lyra's](Lyra-Meadowlight) mother fell gravely ill with a wasting fever, the family sought help from both the Priory and Morwen. As the illness progressed, Morwen requested [Ellara](Ellara)'s assistance in gathering specific herbs, knowing the girl had been trained by [Brother Theron](Brother-Theron). During the treatment, [Ellara](Ellara)'s first spiritual manifestation occurred - a sudden glow emanating from her hands as she held the dying woman's arm. Though Lyra's mother ultimately passed away, this event created an unbreakable bond between [Ellara](Ellara) and [Lyra](Lyra), as well as deepening [Abbot Aris](Abbot-Aris)'s concerns about [Ellara](Ellara)'s unusual connection to something beyond orthodox Eulogian faith.
 
-[EDIT](EDIT)
+Morwen has since watched [Ellara](Ellara) from a distance, recognizing something in the girl that connects to older highland traditions, despite [Ellara](Ellara)'s fear and avoidance of her.
