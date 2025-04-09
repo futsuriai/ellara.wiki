@@ -1,6 +1,6 @@
 # Living Arrangements
 
-Ellara's living situation in the [church hierarchy](Eulogia-Church.md):
+Ellara's living situation in the [church hierarchy](Eulogia-Church):
 
 ## Quarters
 
@@ -8,7 +8,7 @@ Ellara's living situation in the [church hierarchy](Eulogia-Church.md):
 
 - **Size and Features** - Approximately 10 by 12 feet with a narrow bed, small writing desk, prayer kneeler, clothing chest, and a single shelf for personal items. The room has a simple oil lamp and modest fireplace that provides minimal heat in winter.
 
-- **Personal Touches** - Ellara has carefully arranged her [keepsakes](Keepsakes.md) on her shelf in a manner resembling a small shrine. She keeps dried herbs hanging near the window, ostensibly for their scent but also as part of her private rituals.
+- **Personal Touches** - Ellara has carefully arranged her [keepsakes](Keepsakes) on her shelf in a manner resembling a small shrine. She keeps dried herbs hanging near the window, ostensibly for their scent but also as part of her private rituals.
 
 ## Surrounding Environment
 

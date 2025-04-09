@@ -1,2 +1,2 @@
-A windswept, open area near the center of town. Not much more than packed earth. Hosts infrequent market days when shepherds bring wool or traders like [Silas Croft](Silas-Croft.md) set up larger displays. Also used for public announcements from [Reeve Borin](Reeve-Borin.md) or [Abbot Aris](Abbot-Aris.md).
-[EDIT](EDIT.md)
+A windswept, open area near the center of town. Not much more than packed earth. Hosts infrequent market days when shepherds bring wool or traders like [Silas Croft](Silas-Croft) set up larger displays. Also used for public announcements from [Reeve Borin](Reeve-Borin) or [Abbot Aris](Abbot-Aris).
+[EDIT](EDIT)

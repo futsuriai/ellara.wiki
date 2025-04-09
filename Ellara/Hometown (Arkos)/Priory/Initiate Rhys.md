@@ -1,1 +1,1 @@
-A young boy (~10-12) currently in training, likely an orphan given to the Priory after [Ellara](Ellara.md) left. Curious, perhaps a little intimidated by [Abbot Aris](Abbot-Aris.md) and [Brother Mikhael](Brother-Mikhael.md).
+A young boy (~10-12) currently in training, likely an orphan given to the Priory after [Ellara](Ellara) left. Curious, perhaps a little intimidated by [Abbot Aris](Abbot-Aris) and [Brother Mikhael](Brother-Mikhael).
