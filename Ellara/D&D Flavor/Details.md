@@ -2,7 +2,7 @@
 
 ## Character Details
 - **Name:** Ellara
-- **Mechanics:** [Druid](Mechanical-Flavoring) (Circle of Dreams) -- Reflavored to be more directly Clerical
+- **Mechanics:** [Druid](Mechanical-Flavoring) (Circle of Stars) -- Reflavored to be more directly Clerical
 - **Species:**  Human (mechanically Kalashtar)
 - **Level:** 3
 - **Hometown:** [Arkos](Arkos)
