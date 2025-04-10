@@ -1,8 +1,7 @@
 - Official reason cited: "Advanced theological study," hiding the true theological friction related to [unusual spiritual manifestations](Spirit).
 - Relocated from [Arkos](Arkos) to [Capital](Capital)
-- Transfer initiated by [Eulogian doctrine](Eulogia).
 - Higher-ranking [clergy in Capital](Capital-Clergy) mostly unaware; some senior clergy quietly observing.
 - Holds rank higher than acolyte but below bishop (possibly akin to a respected priest or theological scholar).
-- Departure marked by a painful separation from [keepsakes](Keepsakes) for Ellara the night before she left.
-- Journey from [Capital](Capital) was Ellara's first significant travel beyond her isolated hometown.
+- Departure marked by a painful separation from [Lyra Meadowlight](Lyra-Meadowlight) for Ellara the night before she left.
+- Journey from [Capital](Capital) was Ellara's first significant travel beyond her isolated hometown outside of hikes and walks along the Highlands.
 - Now adapting to life in the [Capital](Capital), experiencing both homesickness and new opportunities for spiritual exploration.

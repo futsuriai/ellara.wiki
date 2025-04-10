@@ -1,6 +1,5 @@
-- Raised with Eulogian teachings that label the old ways as dangerous superstition, particularly regarding the [Highland Standing Stones](Highland-Standing-Stones) and ancestral rituals (though she is curious about them especially wher [Lyra Meadowlight](Lyra-Meadowlight) talks about them)
-- Taught to view [folk healers](Morwen-Stonehand) like Morwen with suspicion, considering their practices borderline heretical.
+- Raised with Eulogian teachings that label the old ways as dangerous superstition, particularly regarding the [Highland Standing Stones](Highland-Standing-Stones) and ancestral rituals (though she is curious about them especially when [Lyra Meadowlight](Lyra-Meadowlight) talks about them)
+- Taught to view [folk healers](Morwen-Stonehand) like [Morwen Stonehand](Morwen-Stonehand) with suspicion, considering their practices borderline heretical.
 - Personal spiritual experiences now create significant cognitive dissonance - her manifestations don't align with orthodox Eulogian teachings but feel genuinely divine.
-- Increasingly sympathetic to marginalized beliefs after experiencing her own otherness in the Capital, though still maintains outward orthodoxy.
 - Still deeply uncomfortable with overtly magical practices.
 - Initially carries ingrained prejudices against [Fey](Fey), mythical beings, and Heretical Magics based on upbringing and teachings.
