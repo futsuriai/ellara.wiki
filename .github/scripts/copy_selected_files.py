@@ -44,8 +44,8 @@ def copy_selected_files(source_dir, target_dir):
             web_friendly_name = filename.replace(' ', '-')
             link_name = web_friendly_name.replace('.md', '')
             f.write(f"- [{display_name}]({link_name})\n")
-    
-        
+
+
     # Copy _config.yml
     shutil.copy2(config_dir / "_config.yml", target / "_config.yml")
     
@@ -53,8 +53,8 @@ def copy_selected_files(source_dir, target_dir):
     (target / "assets" / "css").mkdir(parents=True, exist_ok=True)
     
     # Copy custom.scss
-    shutil.copy2(config_dir / "assets" / "css" / "custom.scss", 
-                target / "assets" / "css" / "custom.scss")
+    shutil.copy2(config_dir / "assets" / "css" / "style.scss", 
+                target / "assets" / "css" / "style.scss")
 
     # Find and copy only the specifically included files
     print("Copying selected files...")
