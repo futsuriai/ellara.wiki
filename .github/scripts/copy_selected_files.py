@@ -42,6 +42,36 @@ def copy_selected_files(source_dir, target_dir):
     # with open(target / ".nojekyll", "w") as f:
     #     pass
     
+    # Create _config.yml for theme configuration
+    with open(target / "_config.yml", "w") as f:
+        f.write("title: Light Between Worlds\n")
+        f.write("description: A collection of stories\n\n")
+        f.write("# Theme settings\n")
+        f.write("remote_theme: pmarsceill/just-the-docs\n")
+        f.write("color_scheme: dark\n\n")
+        f.write("# Enable or disable heading anchors\n")
+        f.write("heading_anchors: true\n")
+    
+    # Create necessary directories for assets
+    (target / "assets" / "css").mkdir(parents=True, exist_ok=True)
+    
+    # Create custom.scss for additional styling
+    with open(target / "assets" / "css" / "custom.scss", "w") as f:
+        f.write("---\n---\n\n")  # YAML front matter required for Jekyll processing
+        f.write("// Custom styling\n")
+        f.write("@import \"./color_schemes/dark\";\n\n")
+        f.write("body {\n")
+        f.write("  font-family: 'Georgia', serif;\n")
+        f.write("  line-height: 1.7;\n")
+        f.write("  font-size: 1.1rem;\n")
+        f.write("}\n\n")
+        f.write(".main-content {\n")
+        f.write("  max-width: 800px;\n")
+        f.write("  margin: 0 auto;\n")
+        f.write("  padding: 2rem;\n")
+        f.write("}\n")
+    
+
     # Find and copy only the specifically included files
     print("Copying selected files...")
     files_found = 0
