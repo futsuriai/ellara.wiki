@@ -1,4 +1,3 @@
-# .github/scripts/copy_selected_files.py
 import sys
 import shutil
 from pathlib import Path
@@ -10,8 +9,23 @@ EXCLUDE_ITEMS = {'.git', '.github', '.obsidian', 'README.md', 'private_notes'}
 FORCE_INCLUDE = {'Dusk of the Final Day - Light Between Worlds.md'}
 
 def copy_selected_files(source_dir, target_dir):
-    source = Path(source_dir)
-    target = Path(target_dir)
+    source = Path(source_dir).resolve()
+    target = Path(target_dir).resolve()
+    
+    # Prevent recursion - skip the target directory if it's inside the source
+    if target.is_relative_to(source):
+        target_rel = target.relative_to(source)
+        EXCLUDE_ITEMS.add(target_rel.parts[0])  # Add the target directory name to exclusions
+    
+    # Create index file
+    target.mkdir(parents=True, exist_ok=True)
+    with open(target / "index.md", "w") as f:
+        f.write("# Project Documentation\n\n")
+        f.write("Welcome to the published documentation.\n\n")
+    
+    # Create .nojekyll file (optional - uncomment if you want to bypass Jekyll processing)
+    # with open(target / ".nojekyll", "w") as f:
+    #     pass
     
     for item in source.rglob('*'):
         # Skip excluded items
@@ -19,6 +33,10 @@ def copy_selected_files(source_dir, target_dir):
             # Unless explicitly included
             if item.name not in FORCE_INCLUDE:
                 continue
+                
+        # Skip the target directory itself to prevent recursion
+        if item.is_relative_to(target):
+            continue
         
         # Create relative path
         rel_path = item.relative_to(source)
@@ -37,3 +55,4 @@ if __name__ == "__main__":
         sys.exit(1)
         
     copy_selected_files(sys.argv[1], sys.argv[2])
+    print(f"Files successfully copied to {sys.argv[2]}")
