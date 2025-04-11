@@ -24,5 +24,5 @@ The primary gathering place in [Arkos](Arkos), owned and operated by [Marta Flin
 
 ## Notable Events
 - Weekly gatherings of [quarry workers](Quarry-Guild) after payday
-- Seasonal festivals where even [Brother Theron](Brother-Theron) might make an appearance
+- Seasonal festivals where even [Brother Sorin](Brother-Sorin) might make an appearance
 - Occasional visits from traders bringing news from the [Province](PROVINCE)

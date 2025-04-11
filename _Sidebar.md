@@ -48,7 +48,7 @@
       * [Marta Flint](Marta-Flint)
       * [Morwen Stonehand](Morwen-Stonehand)
       * [Reeve Borin](Reeve-Borin)
-      * [Silas Croft](Silas-Croft)
+      * [Silae Croft](Silae-Croft)
   * **Hometown Connections**
     * [Correspondence](Correspondence)
     * [Homesickness Triggers](Homesickness-Triggers)
@@ -60,7 +60,7 @@
     * [Skills to Develop](Skills-to-Develop)
   * **Relationships**
     * [Abbot Aris](Abbot-Aris)
-    * [Brother Theron](Brother-Theron)
+    * [Brother Sorin](Brother-Sorin)
     * [Lyra Meadowlight](Lyra-Meadowlight)
   * **Spirit**
     * [Spirit](Spirit)
