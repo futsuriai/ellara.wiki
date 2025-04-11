@@ -7,7 +7,7 @@ import os
 FORCE_INCLUDE = {'Dusk of the Final Day - Light Between Worlds.md'}
 
 # Files that should not be deleted when cleaning the target directory
-PRESERVE_FILES = {'.git', '.nojekyll', 'CNAME'}
+PRESERVE_FILES = {'.git', 'CNAME'}
 
 def copy_selected_files(source_dir, target_dir):
     source = Path(source_dir).resolve()
@@ -34,12 +34,13 @@ def copy_selected_files(source_dir, target_dir):
         # Add links to all force-included files
         for filename in sorted(FORCE_INCLUDE):
             display_name = filename.replace('.md', '')
-            link_name = filename.replace(' ', '-').replace('.md', '')
+            web_friendly_name = filename.replace(' ', '-')
+            link_name = web_friendly_name.replace('.md', '')
             f.write(f"- [{display_name}]({link_name})\n")
     
-    # Create .nojekyll file to bypass Jekyll processing
-    with open(target / ".nojekyll", "w") as f:
-        pass
+    # # Create .nojekyll file to bypass Jekyll processing
+    # with open(target / ".nojekyll", "w") as f:
+    #     pass
     
     # Find and copy only the specifically included files
     print("Copying selected files...")
@@ -47,12 +48,14 @@ def copy_selected_files(source_dir, target_dir):
     
     for item in source.rglob('*'):
         if item.is_file() and item.name in FORCE_INCLUDE:
-            # Copy to root of target directory, regardless of original location
-            dest_path = target / item.name
+            # Create a web-friendly version of the filename (replace spaces with hyphens)
+            web_friendly_name = item.name.replace(' ', '-')
+            # Copy to root of target directory with the new name
+            dest_path = target / web_friendly_name
             dest_path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(item, dest_path)
             files_found += 1
-            print(f"Copied: {item.name}")
+            print(f"Copied: {item.name} as {web_friendly_name}")
     
     print(f"Total files copied: {files_found}")
     if files_found < len(FORCE_INCLUDE):
