@@ -1,53 +1,63 @@
 import sys
 import shutil
 from pathlib import Path
+import os
 
-# Files/dirs to EXCLUDE from publishing
-EXCLUDE_ITEMS = {'.git', '.github', '.obsidian', 'README.md', 'private_notes'}
-
-# Optional: Files to INCLUDE even if in excluded directories
+# Files to INCLUDE in publishing (ONLY these files will be copied)
 FORCE_INCLUDE = {'Dusk of the Final Day - Light Between Worlds.md'}
+
+# Files that should not be deleted when cleaning the target directory
+PRESERVE_FILES = {'.git', '.nojekyll', 'CNAME'}
 
 def copy_selected_files(source_dir, target_dir):
     source = Path(source_dir).resolve()
     target = Path(target_dir).resolve()
     
-    # Prevent recursion - skip the target directory if it's inside the source
-    if target.is_relative_to(source):
-        target_rel = target.relative_to(source)
-        EXCLUDE_ITEMS.add(target_rel.parts[0])  # Add the target directory name to exclusions
+    # Create target directory if it doesn't exist
+    target.mkdir(parents=True, exist_ok=True)
+    
+    # Clean the target directory (remove all files except preserved ones)
+    print("Cleaning target directory...")
+    for item in target.glob('*'):
+        if item.name not in PRESERVE_FILES:
+            if item.is_file():
+                item.unlink()
+            elif item.is_dir():
+                shutil.rmtree(item)
     
     # Create index file
-    target.mkdir(parents=True, exist_ok=True)
     with open(target / "index.md", "w") as f:
-        f.write("# Project Documentation\n\n")
-        f.write("Welcome to the published documentation.\n\n")
+        f.write("# Published Documentation\n\n")
+        f.write("Welcome to the published documents.\n\n")
+        f.write("## Available Documents\n\n")
+        
+        # Add links to all force-included files
+        for filename in sorted(FORCE_INCLUDE):
+            display_name = filename.replace('.md', '')
+            link_name = filename.replace(' ', '-').replace('.md', '')
+            f.write(f"- [{display_name}]({link_name})\n")
     
-    # Create .nojekyll file (optional - uncomment if you want to bypass Jekyll processing)
-    # with open(target / ".nojekyll", "w") as f:
-    #     pass
+    # Create .nojekyll file to bypass Jekyll processing
+    with open(target / ".nojekyll", "w") as f:
+        pass
+    
+    # Find and copy only the specifically included files
+    print("Copying selected files...")
+    files_found = 0
     
     for item in source.rglob('*'):
-        # Skip excluded items
-        if any(excluded in item.parts for excluded in EXCLUDE_ITEMS):
-            # Unless explicitly included
-            if item.name not in FORCE_INCLUDE:
-                continue
-                
-        # Skip the target directory itself to prevent recursion
-        if item.is_relative_to(target):
-            continue
-        
-        # Create relative path
-        rel_path = item.relative_to(source)
-        dest_path = target / rel_path
-        
-        # Copy file or create directory
-        if item.is_file():
+        if item.is_file() and item.name in FORCE_INCLUDE:
+            # Copy to root of target directory, regardless of original location
+            dest_path = target / item.name
             dest_path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(item, dest_path)
-        elif item.is_dir() and not dest_path.exists():
-            dest_path.mkdir(parents=True, exist_ok=True)
+            files_found += 1
+            print(f"Copied: {item.name}")
+    
+    print(f"Total files copied: {files_found}")
+    if files_found < len(FORCE_INCLUDE):
+        missing = set(FORCE_INCLUDE) - {item.name for item in source.rglob('*') if item.name in FORCE_INCLUDE}
+        print(f"Warning: Could not find the following files: {missing}")
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
