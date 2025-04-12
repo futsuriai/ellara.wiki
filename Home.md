@@ -65,8 +65,9 @@ Browse the wiki content using the sidebar or the structure below:
     * [Lyra Meadowlight](Lyra-Meadowlight)
   * **Spirit**
     * [Spirit](Spirit)
-  * **Vignettes**
-    * [Dusk of the Final Day   Light Between Worlds](Dusk-of-the-Final-Day---Light-Between-Worlds)
+  * **Stories**
+    * **Short Stories**
+      * [Dusk of the Final Day   Light Between Worlds](Dusk-of-the-Final-Day---Light-Between-Worlds)
 * **Empire**
   * **Capital**
     * [Capital](Capital)
