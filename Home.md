@@ -67,7 +67,7 @@ Browse the wiki content using the sidebar or the structure below:
     * [Spirit](Spirit)
   * **Stories**
     * **Short Stories**
-      * [Dusk of the Final Day   Light Between Worlds](Dusk-of-the-Final-Day---Light-Between-Worlds)
+      * [Light Between Worlds](Light-Between-Worlds)
 * **Empire**
   * **Capital**
     * [Capital](Capital)
