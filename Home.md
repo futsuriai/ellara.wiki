@@ -26,6 +26,7 @@ Browse the wiki content using the sidebar or the structure below:
   * **Hometown (Arkos)**
     * [Arkos](Arkos)
     * [Distance to Capital](Distance-to-Capital)
+    * [Highlands](Highlands)
     * **Locations**
       * [Highland Standing Stones](Highland-Standing-Stones)
       * [Market Square](Market-Square)
