@@ -78,12 +78,14 @@ Browse the wiki content using the sidebar or the structure below:
   * [Eulogia’s Divine Light](Eulogia’s-Divine-Light)
   * [Light Radiance](Light-Radiance)
 * **Hariolar Empire**
-  * **Capital**
-    * [Pharos](Pharos)
   * [Hariolar Empire](Hariolar-Empire)
   * **Hieroterra**
     * **Bastion City**
       * [Bastion City](Bastion-City)
     * [Hieroterra](Hieroterra)
   * [Light Crystal](Light-Crystal)
+  * **Ordonne**
+    * **Capital**
+      * [Pharos](Pharos)
+    * [Ordonne](Ordonne)
 * [Untitled](Untitled)

@@ -1,6 +1,6 @@
 # Daily Rituals
 
-Ellara maintains traditions that blend formal [Eulogian](Eulogia-Church) observances with some Highland traditions.
+Ellara maintains traditions that blend formal [Eulogian](Eulogia-Church) observances with some Highland traditions. Her days in [Bastion City](Bastion-City) are structured around prayer, study, and service within the [local Eulogian temple complex](Eulogia-Temple).
 
 ## Morning Rituals (Dawn)
 

@@ -21,7 +21,7 @@ The Guild maintains a complex relationship with the [Priory of the Steadfast Lig
 The Guild serves as [Arkos](Arkos)'s economic backbone, providing:
 - Employment for local residents
 - Trade connections to the wider [Bastion City](Bastion-City)
-- Since the discovery of [Light Crystals](Light-Crystals) it has put the town on the [Hariolar Empire](Hariolar-Empire)'s radar.
+- Since the discovery of [Light Crystals](Light-Crystal) 8 years ago, it has significantly put Arkos on the [Hariolar Empire](Hariolar-Empire)'s radar, bringing both opportunity and increased Imperial scrutiny.
 - Tax revenue and material support for local infrastructure
 - A counterbalance to the [Priory's](Priory-of-the-Steadfast-Light) religious authority
 

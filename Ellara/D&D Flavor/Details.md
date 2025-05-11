@@ -5,8 +5,8 @@
 - **Mechanics:** [Druid](Mechanical-Flavoring) (Circle of Stars) -- Reflavored to be more directly Clerical
 - **Species:**  Human (mechanically Kalashtar)
 - **Level:** 3
-- **Hometown:** [Arkos](Arkos)
-- **Current Residence:** [The Capital of Hieroterra - Bastion City](Bastion-City)
+- **Hometown:** [Arkos](Arkos) (in the Imperial Province of [Hieroterra](Hieroterra))
+- **Current Residence:** [Bastion City](Bastion-City) (Provincial Capital of Hieroterra)
 - **Appearance:** [Appearance and Attire](Appearance-and-Attire)
 - **Speech:** [Speech and Mannerisms](Speech-and-Mannerisms)
 - **Financial Status:** Modest church stipend

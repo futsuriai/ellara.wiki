@@ -1,5 +1,5 @@
 - Official reason cited: "Advanced theological study," hiding the true theological friction related to [unusual spiritual manifestations](Spirit).
-- Relocated from [Arkos](Arkos) to [Bastion City](Bastion-City)
+- Relocated from [Arkos](Arkos) to [Bastion City](Bastion-City).
 - Higher-ranking [clergy in Capital](Capital-Clergy) mostly unaware; some senior clergy quietly observing.
 - Holds rank higher than acolyte but below bishop (possibly akin to a respected priest or theological scholar).
 - Departure marked by a painful separation from [Lyra Meadowlight](Lyra-Meadowlight) for Ellara the night before she left.
