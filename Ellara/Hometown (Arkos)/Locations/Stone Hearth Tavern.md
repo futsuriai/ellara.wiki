@@ -19,10 +19,10 @@ The primary gathering place in [Arkos](Arkos), owned and operated by [Marta Flin
 ## Menu Offerings
 - Hearty, simple meals prepared with local ingredients
 - Local ales and ciders
-- Select imported wines and spirits from the [Capital](Capital) for special occasions
+- Select imported wines and spirits from [Bastion City](Bastion-City) for special occasions
 - Famous for [Marta's](Marta-Flint) fresh-baked bread
 
 ## Notable Events
 - Weekly gatherings of [quarry workers](Quarry-Guild) after payday
 - Seasonal festivals where even [Brother Sorin](Brother-Sorin) might make an appearance
-- Occasional visits from traders bringing news from the [Province](PROVINCE)
+- Occasional visits from traders bringing news from the [Province](Hieroterra)

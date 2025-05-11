@@ -6,7 +6,7 @@
 - **Species:**  Human (mechanically Kalashtar)
 - **Level:** 3
 - **Hometown:** [Arkos](Arkos)
-- **Current Residence:** [The Capital](Capital)
+- **Current Residence:** [The Capital of Hieroterra - Bastion City](Bastion-City)
 - **Appearance:** [Appearance and Attire](Appearance-and-Attire)
 - **Speech:** [Speech and Mannerisms](Speech-and-Mannerisms)
 - **Financial Status:** Modest church stipend

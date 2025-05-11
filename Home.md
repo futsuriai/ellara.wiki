@@ -69,11 +69,6 @@ Browse the wiki content using the sidebar or the structure below:
   * **Stories**
     * **Short Stories**
       * [Light Between Worlds](Light-Between-Worlds)
-* **Empire**
-  * **Capital**
-    * [Capital](Capital)
-  * **Our Province**
-    * [PROVINCE](PROVINCE)
 * **Eulogia**
   * [Capital Clergy](Capital-Clergy)
   * [Church Archives](Church-Archives)
@@ -82,4 +77,13 @@ Browse the wiki content using the sidebar or the structure below:
   * [Eulogia](Eulogia)
   * [Eulogia’s Divine Light](Eulogia’s-Divine-Light)
   * [Light Radiance](Light-Radiance)
+* **Hariolar Empire**
+  * **Capital**
+    * [Pharos](Pharos)
+  * [Hariolar Empire](Hariolar-Empire)
+  * **Hieroterra**
+    * **Bastion City**
+      * [Bastion City](Bastion-City)
+    * [Hieroterra](Hieroterra)
+  * [Light Crystal](Light-Crystal)
 * [Untitled](Untitled)
