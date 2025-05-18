@@ -55,6 +55,8 @@ Browse the wiki content using the sidebar or the structure below:
     * [Correspondence](Correspondence)
     * [Homesickness Triggers](Homesickness-Triggers)
     * [Keepsakes](Keepsakes)
+  * **Letters**
+    * [Session 1   Night 1](Session-1---Night-1)
   * **Personal Development**
     * [Character Flaws](Character-Flaws)
     * [Goals and Ambitions](Goals-and-Ambitions)
@@ -77,6 +79,9 @@ Browse the wiki content using the sidebar or the structure below:
   * [Eulogia](Eulogia)
   * [Eulogia’s Divine Light](Eulogia’s-Divine-Light)
   * [Light Radiance](Light-Radiance)
+  * **Verses**
+    * [Invocations](Invocations)
+    * [Random Verses](Random-Verses)
 * **Hariolar Empire**
   * [Hariolar Empire](Hariolar-Empire)
   * **Hieroterra**
@@ -88,4 +93,9 @@ Browse the wiki content using the sidebar or the structure below:
     * **Capital**
       * [Pharos](Pharos)
     * [Ordonne](Ordonne)
+* **Session Notes**
+  * **Session 1**
+    * [Raw Session 1](Raw-Session-1)
+    * [Session 1](Session-1)
+    * [Short Summary 1](Short-Summary-1)
 * [Untitled](Untitled)
