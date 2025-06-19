@@ -98,4 +98,7 @@ Browse the wiki content using the sidebar or the structure below:
     * [Raw Session 1](Raw-Session-1)
     * [Session 1](Session-1)
     * [Short Summary 1](Short-Summary-1)
+  * **Session 2**
+    * [Raw Session 2](Raw-Session-2)
+    * [Session 2](Session-2)
 * [Untitled](Untitled)
