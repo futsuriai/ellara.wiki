@@ -100,4 +100,7 @@
   * **Session 2**
     * [Raw Session 2](Raw-Session-2)
     * [Session 2](Session-2)
+  * **Session 3**
+    * [Raw Session 3](Raw-Session-3)
+    * [Session 3](Session-3)
 * [Untitled](Untitled)
