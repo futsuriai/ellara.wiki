@@ -105,4 +105,8 @@
     * [Session 3](Session-3)
   * **Session 4**
     * [Raw Session 4](Raw-Session-4)
+    * [Session 4](Session-4)
+  * **Session 5**
+    * [Raw Session 5](Raw-Session-5)
+    * [Session 5](Session-5)
 * [Untitled](Untitled)
