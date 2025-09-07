@@ -94,20 +94,16 @@ Browse the wiki content using the sidebar or the structure below:
       * [Pharos](Pharos)
     * [Ordonne](Ordonne)
 * **Session Notes**
-  * **Session 1**
-    * [Raw Session 1](Raw-Session-1)
-    * [Session 1](Session-1)
-    * [Short Summary 1](Short-Summary-1)
-  * **Session 2**
-    * [Raw Session 2](Raw-Session-2)
-    * [Session 2](Session-2)
-  * **Session 3**
-    * [Raw Session 3](Raw-Session-3)
-    * [Session 3](Session-3)
-  * **Session 4**
-    * [Raw Session 4](Raw-Session-4)
-    * [Session 4](Session-4)
-  * **Session 5**
-    * [Raw Session 5](Raw-Session-5)
-    * [Session 5](Session-5)
+  * [Raw Session 1](Raw-Session-1)
+  * [Raw Session 2](Raw-Session-2)
+  * [Raw Session 3](Raw-Session-3)
+  * [Raw Session 4](Raw-Session-4)
+  * [Raw Session 5](Raw-Session-5)
+  * [Raw Session 6](Raw-Session-6)
+  * [Session 1](Session-1)
+  * [Session 2](Session-2)
+  * [Session 3](Session-3)
+  * [Session 4](Session-4)
+  * [Session 5](Session-5)
+  * [Short Summary 1](Short-Summary-1)
 * [Untitled](Untitled)
