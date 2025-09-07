@@ -104,5 +104,6 @@
   * [Session 3](Session-3)
   * [Session 4](Session-4)
   * [Session 5](Session-5)
+  * [Session 6](Session-6)
   * [Short Summary 1](Short-Summary-1)
 * [Untitled](Untitled)
