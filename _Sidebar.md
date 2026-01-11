@@ -96,6 +96,7 @@
   * [Raw Session 1](Raw-Session-1)
   * [Raw Session 10](Raw-Session-10)
   * [Raw Session 11](Raw-Session-11)
+  * [Raw Session 12](Raw-Session-12)
   * [Raw Session 2](Raw-Session-2)
   * [Raw Session 3](Raw-Session-3)
   * [Raw Session 4](Raw-Session-4)
@@ -107,6 +108,7 @@
   * [Session 1](Session-1)
   * [Session 10](Session-10)
   * [Session 11](Session-11)
+  * [Session 12](Session-12)
   * [Session 2](Session-2)
   * [Session 3](Session-3)
   * [Session 4](Session-4)
@@ -116,4 +118,5 @@
   * [Session 8](Session-8)
   * [Session 9](Session-9)
   * [Short Summary 1](Short-Summary-1)
+  * **Transcripts**
 * [Untitled](Untitled)
