@@ -103,6 +103,7 @@ Browse the wiki content using the sidebar or the structure below:
   * **Raw Session 15 Chunks**
   * [Raw Session 15 copy](Raw-Session-15-copy)
   * [Raw Session 15](Raw-Session-15)
+  * [Raw Session 16](Raw-Session-16)
   * [Raw Session 2](Raw-Session-2)
   * [Raw Session 3](Raw-Session-3)
   * [Raw Session 4](Raw-Session-4)
@@ -118,7 +119,10 @@ Browse the wiki content using the sidebar or the structure below:
   * [Session 13](Session-13)
   * [Session 14](Session-14)
   * [Session 15](Session-15)
+  * [Session 16](Session-16)
   * [Session 2](Session-2)
+  * **Session 3**
+    * [Session 3](Session-3)
   * [Session 3](Session-3)
   * [Session 4](Session-4)
   * [Session 5](Session-5)
