@@ -12,6 +12,12 @@
     * [Personality Traits](Personality-Traits)
     * [Transfer to the Capital](Transfer-to-the-Capital)
     * [Views and Prejudices](Views-and-Prejudices)
+  * **Campaign State**
+    * [Ellara Current State](Ellara-Current-State)
+    * [Ellara Threads and Callbacks](Ellara-Threads-and-Callbacks)
+    * [Knowledge Boundary and Dramatic Irony](Knowledge-Boundary-and-Dramatic-Irony)
+    * **Session Briefs**
+      * [Session 21 Analysis](Session-21-Analysis)
   * **Capital Life**
     * [Appearance and Attire](Appearance-and-Attire)
     * [Daily Rituals](Daily-Rituals)
