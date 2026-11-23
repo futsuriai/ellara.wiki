@@ -19,6 +19,7 @@ Browse the wiki content using the sidebar or the structure below:
     * [Knowledge Boundary and Dramatic Irony](Knowledge-Boundary-and-Dramatic-Irony)
     * **Session Briefs**
       * [Session 21 Analysis](Session-21-Analysis)
+      * [Session 22 Analysis](Session-22-Analysis)
   * **Capital Life**
     * [Appearance and Attire](Appearance-and-Attire)
     * [Daily Rituals](Daily-Rituals)
@@ -116,6 +117,7 @@ Browse the wiki content using the sidebar or the structure below:
   * [Raw Session 2](Raw-Session-2)
   * [Raw Session 20](Raw-Session-20)
   * [Raw Session 21](Raw-Session-21)
+  * [Raw Session 22](Raw-Session-22)
   * [Raw Session 3](Raw-Session-3)
   * [Raw Session 4](Raw-Session-4)
   * [Raw Session 5](Raw-Session-5)
@@ -137,6 +139,7 @@ Browse the wiki content using the sidebar or the structure below:
   * [Session 2](Session-2)
   * [Session 20](Session-20)
   * [Session 21](Session-21)
+  * [Session 22](Session-22)
   * **Session 3**
     * [Session 3](Session-3)
   * [Session 3](Session-3)
