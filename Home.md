@@ -20,6 +20,7 @@ Browse the wiki content using the sidebar or the structure below:
     * **Session Briefs**
       * [Session 21 Analysis](Session-21-Analysis)
       * [Session 22 Analysis](Session-22-Analysis)
+      * [Session 23 Analysis](Session-23-Analysis)
   * **Capital Life**
     * [Appearance and Attire](Appearance-and-Attire)
     * [Daily Rituals](Daily-Rituals)
@@ -118,6 +119,7 @@ Browse the wiki content using the sidebar or the structure below:
   * [Raw Session 20](Raw-Session-20)
   * [Raw Session 21](Raw-Session-21)
   * [Raw Session 22](Raw-Session-22)
+  * [Raw Session 23](Raw-Session-23)
   * [Raw Session 3](Raw-Session-3)
   * [Raw Session 4](Raw-Session-4)
   * [Raw Session 5](Raw-Session-5)
@@ -140,6 +142,7 @@ Browse the wiki content using the sidebar or the structure below:
   * [Session 20](Session-20)
   * [Session 21](Session-21)
   * [Session 22](Session-22)
+  * [Session 23](Session-23)
   * **Session 3**
     * [Session 3](Session-3)
   * [Session 3](Session-3)
