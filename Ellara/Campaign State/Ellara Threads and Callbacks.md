@@ -1,46 +1,44 @@
 # Ellara Threads and Callbacks
 
 > Living tracker of Ellara's actionable next-session hooks, long-term arcs, verbatim RP callbacks, and resolved threads.
-> Current target: **Session 24 — *Aftermath on the Express*** (The Astral Express · Pharus).
-> See also: [Ellara Current State](Ellara-Current-State), [Knowledge Boundary and Dramatic Irony](Knowledge-Boundary-and-Dramatic-Irony), [Session 23 Analysis](Session-23-Analysis).
+> Current target: **Session 25 — *First Steps in the Capital*** (Pharus).
+> See also: [Ellara Current State](Ellara-Current-State), [Knowledge Boundary and Dramatic Irony](Knowledge-Boundary-and-Dramatic-Irony), [Session 24 Analysis](Session-24-Analysis).
 
 ---
 
-## Immediate Next-Session Hooks (Session 24 — The Astral Express → Pharus)
+## Immediate Next-Session Hooks (Session 25 — Pharus)
 
-### 1. Emergency Triage, Disguises & Corridor Aftermath (First 60 Seconds)
-- **What Happened:** The bandit ambush ended with the crime lord, bandit deceiver, and crew dead in the corridor around cabins 304–308. **Berridin ("Din") is unconscious** from poisoned daggers, **Ysidor** is wounded and **dropped his "Griffin" disguise** (granite veins visible), **Witty** is sprawled in his own *Grease*, and terrified first-class passengers are hiding in nearby cabins.
-- **Why It Matters Right Now:** **No Shadowed passengers are allowed** on the Astral Express. Train crew and platform/security guards could arrive at any second, and Ellara is already out of 3rd-level spell slots (though she still has lower-level healing, *Lesser Restoration*, and *Goodberry*).
+### 1. Settle Into the Eulogian Dormitories, Long Rest & Reconnect Across Pharus
+- **What Happened:** Upon arriving in [Pharus](Pharos), the party split three ways: Witty and Din rode off with a Lighthouse representative without a backward glance, Nyx and Ysidor slipped away to find their own lodging, and **Brother Dante** picked up Ellara on **Proctor Eduard's** missive. Because the train ride only allowed a short rest, Ellara is still down her Session 23 spell slots (including both 3rd-level slots).
 - **Actionable Moves:**
-  - Stabilize and heal **Berridin** immediately (checking for lingering poison) and patch up **Ysidor**.
-  - Get **Ysidor's disguise** restored (or get him safely inside a cabin until Din is conscious to recast it) *before* train staff see him.
-  - Step forward in her **Eulogian robes** with her signed church travel permit to calm the frightened passengers and frame the corridor carnage cleanly as **self-defense** against armed highwaymen who invaded Room 305 and ambushed the corridor.
+  - Take a **long rest** at the Eulogian initiate dormitories (restoring spell slots and selecting Level 5 spells) and meditate with her highland herbs to check in on her quiet [Spirit](Spirit) in the capital.
+  - Use her **Sending Stone** (or arrange a quiet rendezvous) to locate Nyx, Ysidor, Witty, and Din and establish a safe communication plan in [Pharus](Pharos).
 
-### 2. Searching the Bandits & Questioning Why They Struck
-- **What Happened:** An intruder confronted Witty and Din inside Room 305 (which Witty broadcast over his sending stone), backed up in the hallway by a lethal **bandit crime lord**, a spellcasting **bandit deceiver** (*Hold Person*, *Blinding Flash*), and armed reinforcements.
+### 2. Tour the Grand Cathedral & Probe the Hýr / Nites Mystery
+- **What Happened:** **Brother Dante** (20 years in Pharus) explained Eulogia's three capital holdings (initiate dormitories, administrative building, and **Grand Cathedral** near the Imperial Palace), noted that the **Bridegroom of Eulogia** is away on business, and revealed that **Nites's body** lies entombed in a **restricted necropolis** beneath the Grand Cathedral.
 - **Actionable Moves:**
-  - Search the crime lord and deceiver before train guards haul the bodies away: were they ordinary luxury-train robbers, or did someone tip them off about Room 305 / Witty / the party?
-  - Clear the air gently with Din and Witty on Witty's sending-stone remark that Din killed the first bandit *"kind of unprovoked."*
+  - Accept Dante's offer to tour the dormitories and **Grand Cathedral**—paying close attention to any subtle spiritual or magical resonance near Nites's tomb (echoing the *"something old and strange"* she felt near Hýr in Session 17).
+  - Leverage Dante's candor about complacent capital aristocrats to gently test his views on church politics, [Light Crystals](Light-Crystal), and the **Bridegroom of Eulogia's** absence—while staying mindful that he was briefed by **Proctor Eduard's** missive.
+  - Seek access to the **Grand Library** or Eulogian archives to investigate the **Session 18 Hýr/Nites contradiction**, the woman redacted by "the Static," and who wrote the **anonymous pamphlets** that flipped church doctrine on Light Crystals.
 
-### 3. Processing *"Return to the Shadows"* with Ysidor
-- **What Happened:** When Ellara's *Moonbeam* burned a shouting bandit to ash (before incinerating three more reinforcements), Ysidor asked *"How do you feel about that?"* and Ellara replied: *"The light says that those who walk in the shadows must return to the shadows."* (`session-23.md:166–168`).
-- **Actionable Move:** Once Din is safe and the corridor settles, check in honestly with **Ysidor** about how harsh those words sounded—especially coming from the acolyte who once said *"All creatures will find redemption in the Light."*
-
-### 4. Debriefing Witty's Lighthouse Contract & Sharing Her Reeves Warning Before Pharus
-- **What Happened:** In the rush to pack and board the next-day noon train, Ellara never got a real debrief on what happened inside **Duskbreaker Lighthouse**—nor did she warn Witty about her Session 22 `Insight Dirty 20` read of **Donnathan Reeves** (cocky, controlling, barely hiding how little he thinks of Witty).
+### 3. Debrief Witty's Lighthouse Contract & Share Her Reeves Warning
+- **What Happened:** Witty and Din bolted into a Lighthouse carriage before Ellara ever got a debrief on what happened inside **Duskbreaker Lighthouse**—or warned Witty about her Session 22 `Insight Dirty 20` read of **Donnathan Reeves** (cocky, controlling, barely hiding how little he thinks of Witty).
 - **Actionable Moves:**
-  - Use the remaining hours of the five-hour Express ride to ask Witty what actually happened inside the Lighthouse, what his contract commits him to, and what Reeves expects from **Torchlight College** scouting—while sharing her `Insight Dirty 20` warning so Witty doesn't walk blindly into Reeves's leash.
-  - Confirm with the party what happened to the **artificial Titan crystal** that was sitting at Whitman Manor before everyone boarded the train.
+  - Once reconnected, press Witty on what his Lighthouse contract actually commits him to in [Pharus](Pharos) and what Reeves expects from **Torchlight College** scouting, and share her `Insight Dirty 20` warning before Witty gets deeper under Reeves's thumb.
+  - Confirm with the party what happened to the **artificial Titan crystal** last seen at Whitman Manor.
 
-### 5. Arriving in [Pharus](Pharos) — Grand Library, Eulogia Seat & Torchlight College
-- **What Happened:** Ellara parted warmly with a pleased **Proctor Eduard** and is arriving in the imperial capital—political seat of the [Eulogia](Eulogia)—on a signed Eulogian return permit.
+### 4. Dividing the Train Spoils & Probing Din's *"Caster"* Claim
+- **What Happened:** On the Express, Din looted a **Spell Ring of Refilling**, **Slippers of Spider Climbing**, and a **Staff of the Python** (giant constrictor snake form), plus **75 gp** from the train guards. Din insisted on holding all three for now, remarked the staff would probably be a good item for Ellara, and casually explained *"I am a caster, actually."*
 - **Actionable Moves:**
-  - Use the **Grand Library** and Eulogian archives in [Pharus](Pharos) to investigate the **Session 18 Hýr/Nites contradiction**, the woman erased by "the Static," and who wrote the **anonymous pamphlets** that flipped church doctrine on [Light Crystals](Light-Crystal).
-  - Watch for news (or letters) from **Proctor Eduard** regarding his private meeting with **Donnathan Reeves** back in Bastion and what he meant by whispers that **Michelle Fabergé** was *"not so proper."*
-  - Coordinate with **Nyx** on his 600+ years / Hýr connection while balancing Witty's envoy cover.
+  - Revisit loot distribution when the party regroups—deciding whether Ellara wants the **Staff of the Python** (and whether summoning a giant constrictor snake fits or risks exposing her hidden druidic side!).
+  - Gently ask Din what he meant by *"I am a caster, actually"* and *"in a previous life I was a summoner."*
+
+### 5. Processing *"Return to the Shadows"* & Her Slap with Ysidor and Nyx
+- **What Happened:** In Session 23, Ellara answered Ysidor's *"How do you feel about that?"* with the stark line *"The light says that those who walk in the shadows must return to the shadows."* In Session 24, she swung right back to mercy and dignity—slapping Nyx for suggesting she vaporize the corpses (*"What are you saying? That's unconscionable"*) and defending Ysidor's faith on the train (*"Tell that to Ysidor"*).
+- **Actionable Move:** Take a quiet moment with Ysidor (and Nyx) once they regroup in Pharus to unpack that tension honestly—and ask Nyx about his 600+ years / Hýr connection when the dust settles.
 
 ### 6. Unveiling Level 5 Magic & Navigating Her Druidic Secrecy
-Ellara hit Level 5 in Session 19 and still has not cast any native **3rd-level Druid spell** in play (both 3rd-level slots in Session 23 went to upcasting *Healing Word* and *Guiding Bolt*). Once she takes a long rest in [Pharus](Pharos), thematic choices include *Daylight* (confronting false light), *Dispel Magic* (testing Lighthouse wards or "the Static"), *Revivify* (answering how often allies drop—Ysidor and Din both went down on the Express), *Meld into Stone*, or *Speak with Plants*. Equally live: whether she keeps hiding her beast/druidic side from her companions.
+Once Ellara completes a long rest at the Eulogian dormitories, she will have both **3rd-level Druid spell slots** back—still having never cast a native 3rd-level Druid spell in play. Thematic picks for [Pharus](Pharos) include *Daylight* (confronting false light), *Dispel Magic* (testing Lighthouse wards or "the Static"), *Revivify* (after watching Ysidor and Din drop on the train), *Meld into Stone*, or *Speak with Plants*. Equally live: whether she keeps hiding her beast/druidic side from her companions (especially if Din hands her a **Staff of the Python**).
 
 ---
 
@@ -78,12 +76,18 @@ Ellara hit Level 5 in Session 19 and still has not cast any native **3rd-level D
 - *"There are so many things wrong with what you just said, but perhaps that is a discussion for not this late an hour."* *(Session 22 — to Eduard's "first crush" teasing)*
 - *"Thank you, Eve."* *(Session 22 — covering Witty's "Din" slip at dinner)*
 - *"The light says that those who walk in the shadows must return to the shadows."* *(Session 23 — to Ysidor after burning a shouting bandit to ash with Moonbeam)*
+- *"What are you saying? That's unconscionable."* / *"They may have been bandits, but we can't desecrate their bodies like that. We should just report it to the train authorities and say we were defending ourselves."* *(Session 24 — slapping Nyx after he suggested vaporizing the bandit corpses)*
+- *"Tell that to Ysidor."* *(Session 24 — on the Empire recognizing only Eulogia)*
+- *"I thought Bastion City was the big city compared to where I'm from. I didn't even know people could live in such a large place."* *(Session 24 — arriving in Pharus)*
+- *"I never dreamed I would be able to come to such a sacred site all the way from Arcos."* / *"Of course, I never thought I'd be worthy to go down myself, just being so close is quite the honor."* *(Session 24 — to Brother Dante on Nites's necropolis beneath the Grand Cathedral)*
 
 ### Echoes from Others to Call Back in RP
 - **[Lyra Meadowlight](Lyra-Meadowlight) (`dnd:correspondence.js`, [Keepsakes](Keepsakes)):** *"remember that you are not just a vessel for the Light. You are a person, too."* / *"Not everything that glitters is sunstone."* / *"Find me in the light between worlds."*
 - **Meri:** *"The Light is too blinding... Do not let your faith blind you."* *(Session 7)* / *"Everything will return to Hyr."* *(Session 20)*
-- **Ysidor:** *"Maybe, but they didn't feel welcome when they were alive. I don't think they'll feel very welcome when they're dead."* *(Session 21)* vs. *"It's okay, I accept your apology and I'm sorry if I acted wrong. If you trust Proctor Eduard like I trust Meri, I trust him too, because you're my friend and I trust you."* *(Session 22)* / *"How do you feel about that?"* *(Session 23 — after Ellara's Moonbeam kill)*
-- **Nyx:** *"I do bad things, but I'm not a monster."* *(Session 13)* / *"It means you're a good person... We're here for you."* *(Session 14)* / *"we're going to see another fucking crystal. This wasn't the first. You and I both know that."* / *"I've lived long enough to see just about everyone betray me at some point."* *(Session 21)* / dropping *"Master Nyx"* formalities in the dining car *(Session 23)*
+- **Ysidor:** *"Maybe, but they didn't feel welcome when they were alive. I don't think they'll feel very welcome when they're dead."* *(Session 21)* vs. *"It's okay, I accept your apology and I'm sorry if I acted wrong. If you trust Proctor Eduard like I trust Meri, I trust him too, because you're my friend and I trust you."* *(Session 22)* / *"How do you feel about that?"* *(Session 23)* / *"Thank you, Ellara."* & *"We don't need a shrine, it's fine."* *(Session 24)*
+- **Nyx:** *"I do bad things, but I'm not a monster."* *(Session 13)* / *"It means you're a good person... We're here for you."* *(Session 14)* / *"we're going to see another fucking crystal. This wasn't the first. You and I both know that."* / *"I've lived long enough to see just about everyone betray me at some point."* *(Session 21)* / dropping *"Master Nyx"* formalities *(Session 23)* / *"And you think I'm bad, Ellara. At least I don't desecrate the dead like that."* *(Session 24)*
+- **Berridin ("Din"):** *"I am a caster, actually."* *(Session 24 — summoning the giant constrictor snake from the Staff of the Python)*
+- **Brother Dante:** *"The citizens and aristocrats who attend service there don't understand how sacred the ground is. When you see it every day it becomes mundane and they forget the awe of it."* *(Session 24 — on the Grand Cathedral)*
 - **Proctor Eduard:** *"Dawn will always come again, child. Even with clouds, when you cannot see the rising sun, dawn shall come."* *(Session 21)* / *"We want to ensure you have a proper Eulogian. While Director Fabergé was proper, there was whispering of not so proper, so Eulogia is concerned about the next one."* *(Session 22)*
 - **Hýr:** *"Everything rhymes, and so I do slumber."* *(Session 17)*
 
@@ -99,6 +103,7 @@ Ellara hit Level 5 in Session 19 and still has not cast any native **3rd-level D
 
 ## Resolved / Archived Threads
 
+- **Astral Express Corridor Triage, Disguises & Train Robbery Aftermath:** Resolved in Session 24—Ysidor revived Din with *Lay on Hands*, Ellara refused Nyx's suggestion to vaporize the bodies, train guards confirmed thieves hit multiple cars and removed the bodies (later paying Din **75 gp** in Pharus), and Ysidor restored his disguise before arriving in the capital (`session-24.md:13–99, 159–163, 234`).
 - **Deciding Whether to Relocate to [Pharus](Pharos) & Boarding the Train:** Resolved in Session 23—Witty signed the Lighthouse envoy contract, Berridin funded Nyx and Ysidor's tickets from Witty's allowance account, Ellara bid farewell to Eduard and signed her Eulogia return permit, and the whole party boarded **The Astral Express** (`session-23.md:91–127`).
 - **Clearing the Air with Ysidor (Hearsay, Secret Blessing & Eduard Visit):** Resolved in Session 22—Ellara apologized, confessed both her visit to Eduard and her secret `Deception 17` crystal blessing, and Ysidor forgave her wholeheartedly (`session-22.md:98–106`).
 - **Eduard's Romantic Misconception About Witty:** Resolved in Session 22's carriage ride when Ellara earnestly clarified that for *"many, many reasons"* Witty is strictly a friend (`session-22.md:196`).

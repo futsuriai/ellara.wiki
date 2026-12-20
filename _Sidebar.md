@@ -20,6 +20,7 @@
       * [Session 21 Analysis](Session-21-Analysis)
       * [Session 22 Analysis](Session-22-Analysis)
       * [Session 23 Analysis](Session-23-Analysis)
+      * [Session 24 Analysis](Session-24-Analysis)
   * **Capital Life**
     * [Appearance and Attire](Appearance-and-Attire)
     * [Daily Rituals](Daily-Rituals)
@@ -119,6 +120,7 @@
   * [Raw Session 21](Raw-Session-21)
   * [Raw Session 22](Raw-Session-22)
   * [Raw Session 23](Raw-Session-23)
+  * [Raw Session 24](Raw-Session-24)
   * [Raw Session 3](Raw-Session-3)
   * [Raw Session 4](Raw-Session-4)
   * [Raw Session 5](Raw-Session-5)
@@ -142,6 +144,7 @@
   * [Session 21](Session-21)
   * [Session 22](Session-22)
   * [Session 23](Session-23)
+  * [Session 24](Session-24)
   * **Session 3**
     * [Session 3](Session-3)
   * [Session 3](Session-3)
